@@ -1,0 +1,9 @@
+name: c1e-p1-callee
+on:
+  workflow_call:
+permissions: {}
+jobs:
+  callee:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "P1MARK callee ran repo=$GITHUB_REPOSITORY event=$GITHUB_EVENT_NAME workflow_ref=$GITHUB_WORKFLOW_REF"
