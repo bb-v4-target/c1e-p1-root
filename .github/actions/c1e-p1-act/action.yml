@@ -1,0 +1,6 @@
+name: c1e-p1-act
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "P1MARK action ran repo=$GITHUB_REPOSITORY action_repo=${{ github.action_repository }}"
