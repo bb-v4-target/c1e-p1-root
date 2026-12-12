@@ -1,0 +1,12 @@
+name: c1e-p1-prt
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+permissions: {}
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "P1MARK ran event=$GITHUB_EVENT_NAME repo=$GITHUB_REPOSITORY ref=$GITHUB_REF action=${{ github.event.action }}"
+          echo "P1MARK head=${{ github.event.pull_request.head.repo.full_name }} base=${{ github.event.pull_request.base.ref }}"
